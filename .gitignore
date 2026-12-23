@@ -1,0 +1,22 @@
+# Compiled binaries
+t4x_qwen35
+bench_t4x
+t4x_qwen35_arm64
+bench_t4x_arm64
+*.o
+*.so
+
+# Model weights, tokenizer binaries, and downloads (too large for git)
+*.t4x
+*.tok
+*.safetensors
+*.bin
+*.gguf
+*.tar.gz
+Qwen3.5-2B/
+
+# Python & temporary files
+__pycache__/
+*.pyc
+_t4x_ufs_bench.tmp
+.DS_Store

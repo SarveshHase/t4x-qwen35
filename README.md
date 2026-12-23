@@ -4,6 +4,8 @@ A **zero-dependency, bare-metal C11 LLM engine** written from scratch for runnin
 
 No `llama.cpp`, no PyTorch, no ONNX Runtime, no NeuroPilot—just **~120 KB of pure C11 + ARMv8.2-A `SDOT` (`vdotq_s32`) + pthreads + Linux UFS `O_DIRECT` + an embedded offline mobile PWA & OpenAI-compatible HTTP/SSE server**.
 
+> **New to AI / LLMs?** Read the full beginner-friendly walkthrough in **[GUIDE.md](GUIDE.md)**—it explains tokens, quantization, Gated DeltaNet, Dimensity 7300 `SDOT` tricks, and every file in plain English.
+
 ---
 
 ## Real Benchmarks on Vivo T4x 5G (Dimensity 7300)
